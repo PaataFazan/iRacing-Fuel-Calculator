@@ -1,0 +1,5 @@
+{
+  "name": "iRacing Fuel Calculator",
+  "description": "A sleek and modern web application to calculate the necessary fuel for iRacing events based on track, fuel consumption, and remaining laps.",
+  "requestFramePermissions": []
+}
